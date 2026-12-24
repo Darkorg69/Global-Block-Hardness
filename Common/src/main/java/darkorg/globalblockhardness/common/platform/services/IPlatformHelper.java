@@ -1,4 +1,4 @@
-package darkorg.globalblockhardness.platform.services;
+package darkorg.globalblockhardness.common.platform.services;
 
 public interface IPlatformHelper {
     /**

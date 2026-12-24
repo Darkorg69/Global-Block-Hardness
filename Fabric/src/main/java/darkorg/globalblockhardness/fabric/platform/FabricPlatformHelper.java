@@ -1,6 +1,6 @@
-package darkorg.globalblockhardness.platform;
+package darkorg.globalblockhardness.fabric.platform;
 
-import darkorg.globalblockhardness.platform.services.IPlatformHelper;
+import darkorg.globalblockhardness.common.platform.services.IPlatformHelper;
 import net.fabricmc.loader.api.FabricLoader;
 
 public class FabricPlatformHelper implements IPlatformHelper {
@@ -18,6 +18,4 @@ public class FabricPlatformHelper implements IPlatformHelper {
     public boolean isDevelopmentEnvironment() {
         return FabricLoader.getInstance().isDevelopmentEnvironment();
     }
-
-
 }

@@ -1,6 +1,6 @@
-package darkorg.globalblockhardness.mixin;
+package darkorg.globalblockhardness.common.mixin;
 
-import darkorg.globalblockhardness.config.GlobalBlockHardnessConfig;
+import darkorg.globalblockhardness.common.config.GlobalBlockHardnessConfig;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;

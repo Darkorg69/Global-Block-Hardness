@@ -1,11 +1,11 @@
-package darkorg.globalblockhardness;
+package darkorg.globalblockhardness.fabric;
 
+import darkorg.globalblockhardness.common.GlobalBlockHardness;
 import net.fabricmc.api.ModInitializer;
 
 public class GlobalBlockHardnessFabric implements ModInitializer {
     @Override
     public void onInitialize() {
-        GlobalBlockHardnessCommon.LOGGER.debug("Hello, Fabric!");
-        GlobalBlockHardnessCommon.init();
+        GlobalBlockHardness.init();
     }
 }

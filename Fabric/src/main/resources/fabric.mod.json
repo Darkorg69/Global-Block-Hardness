@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "id": "${mod_id}",
   "version": "${mod_version}",
-  "name": "${mod_displayName}",
-  "description": "${description}",
+  "name": "${mod_name}",
+  "description": "${mod_description}",
   "authors": [
-    "${author}"
+    "${authors}"
   ],
   "contact": {
     "homepage": "${displayURL}",
@@ -17,16 +17,15 @@
   "environment": "*",
   "entrypoints": {
     "main": [
-      "darkorg.globalblockhardness.GlobalBlockHardnessFabric"
+      "darkorg.globalblockhardness.fabric.GlobalBlockHardnessFabric"
     ]
   },
   "mixins": [
-    "${mod_id}.mixins.json",
-    "${mod_id}.fabric.mixins.json"
+    "${mod_id}.common.mixins.json"
   ],
   "depends": {
-    "java": ">=17",
-    "minecraft": "${minecraft_version}",
+    "java": ">=21",
+    "minecraft": "${fabric_minecraft_version_range}",
     "fabricloader": ">=${fabric_loader_version}",
     "fabric-api": "*",
     "lightconfig": ">=${lightconfig_version}"

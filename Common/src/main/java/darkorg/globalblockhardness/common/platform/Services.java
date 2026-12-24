@@ -1,7 +1,7 @@
-package darkorg.globalblockhardness.platform;
+package darkorg.globalblockhardness.common.platform;
 
-import darkorg.globalblockhardness.GlobalBlockHardnessCommon;
-import darkorg.globalblockhardness.platform.services.IPlatformHelper;
+import darkorg.globalblockhardness.common.GlobalBlockHardness;
+import darkorg.globalblockhardness.common.platform.services.IPlatformHelper;
 
 import java.util.ServiceLoader;
 
@@ -13,7 +13,7 @@ public class Services {
             return new NullPointerException("Failed to load service for " + pService.getName());
         });
 
-        GlobalBlockHardnessCommon.LOGGER.debug("Loaded {} for service {}", loadedService, pService);
+        GlobalBlockHardness.LOGGER.debug("Loaded {} for service {}", loadedService, pService);
 
         return loadedService;
     }

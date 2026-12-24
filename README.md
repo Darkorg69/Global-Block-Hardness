@@ -4,7 +4,7 @@
 
 # Global Block Hardness
 
-[![GitHub License](https://img.shields.io/github/license/darkorg69/global-block-hardness)](https://github.com/Darkorg69/GlobalBlockHardness?tab=MIT-1-ov-file)
+[![GitHub License](https://img.shields.io/github/license/darkorg69/global-block-hardness)](https://github.com/Darkorg69/Global-Block-Hardness?tab=MIT-1-ov-file)
 
 [![CurseForge Downloads](https://img.shields.io/curseforge/dt/557092?logo=curseforge)](https://www.curseforge.com/minecraft/mc-mods/global-block-hardness)
 [![Modrinth Downloads](https://img.shields.io/modrinth/dt/global-block-hardness?logo=modrinth)](https://modrinth.com/mod/global-block-hardness)
