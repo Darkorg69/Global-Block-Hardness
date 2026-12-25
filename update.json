@@ -7,10 +7,15 @@
   "1.21.1": {
     "26.1": "Initial 1.21.1 release for Fabric and NeoForge. Requires Light Config 26.1 or later."
   },
+  "26.4.1": {
+    "26.1": "Initial 26.4.1 release for Fabric and NeoForge. Requires Light Config 26.1 or later."
+  },
   "promos": {
     "1.20.1-latest": "1.0.1",
     "1.20.1-recommended": "1.0.1",
     "1.21.1-latest": "26.1",
-    "1.21.1-recommended": "26.1"
+    "1.21.1-recommended": "26.1",
+    "26.4.1-latest": "26.1",
+    "26.4.1-recommended": "26.1"
   }
 }

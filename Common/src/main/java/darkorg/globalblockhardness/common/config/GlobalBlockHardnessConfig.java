@@ -9,7 +9,7 @@ import darkorg.lightconfig.common.impl.value.BooleanValue;
 import darkorg.lightconfig.common.impl.value.FloatValue;
 import darkorg.lightconfig.common.impl.value.ListStringValue;
 import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.block.Block;
 import org.apache.commons.lang3.tuple.Pair;
 
@@ -112,13 +112,13 @@ public final class GlobalBlockHardnessConfig {
                 continue;
             }
 
-            ResourceLocation id = ResourceLocation.tryParse(entry);
+            Identifier id = Identifier.tryParse(entry);
             if (id == null) {
                 GlobalBlockHardness.LOGGER.warn("Cannot parse malformed block in [{}]: [{}]", pKey, rawEntry);
                 continue;
             }
 
-            Block block = BuiltInRegistries.BLOCK.get(id);
+            Block block = BuiltInRegistries.BLOCK.getValue(id);
             if (block == null) {
                 GlobalBlockHardness.LOGGER.warn("Unknown block in [{}]: [{}]", pKey, rawEntry);
                 continue;
@@ -142,13 +142,13 @@ public final class GlobalBlockHardnessConfig {
                 continue;
             }
 
-            ResourceLocation id = ResourceLocation.tryParse(entry.substring(0, separator).trim());
+            Identifier id = Identifier.tryParse(entry.substring(0, separator).trim());
             if (id == null) {
                 GlobalBlockHardness.LOGGER.warn("Cannot parse malformed block in [override]: [{}]", rawEntry);
                 continue;
             }
 
-            Block block = BuiltInRegistries.BLOCK.get(id);
+            Block block = BuiltInRegistries.BLOCK.getValue(id);
             if (block == null) {
                 GlobalBlockHardness.LOGGER.warn("Unknown block in [override]: [{}]", rawEntry);
                 continue;
